@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EcoTrip</title>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="header">
+<div class="container">
+
+<h1 class="header__title">
+🍃 Calculadora de Emissão de CO₂
+</h1>
+
+<p class="header__subtitle">
+Descubra o impacto ambiental da sua viagem e compare meios de transporte.
+</p>
+
+</div>
+</header>
+
+<main class="container">
+
+<form id="calculator-form" class="form">
+
+<div class="form__group">
+
+<label for="origin">Origem</label>
+
+<input
+id="origin"
+list="cities-list"
+required
+>
+
+</div>
+
+<div class="form__group">
+
+<label for="destination">Destino</label>
+
+<input
+id="destination"
+list="cities-list"
+required
+>
+
+</div>
+
+<datalist id="cities-list"></datalist>
+
+<div class="form__group">
+
+<label for="distance">Distância (km)</label>
+
+<input
+id="distance"
+type="number"
+readonly
+required
+>
+
+<small id="distance-helper">
+A distância será preenchida automaticamente
+</small>
+
+</div>
+
+<div class="form__group">
+
+<label>
+
+<input
+type="checkbox"
+id="manual-distance"
+>
+
+Inserir distância manualmente
+
+</label>
+
+</div>
+
+<h3>Meio de Transporte</h3>
+
+<div class="transport-grid">
+
+<label>
+<input type="radio" name="transport" value="bicycle">
+🚲 Bicicleta
+</label>
+
+<label>
+<input type="radio" name="transport" value="car" checked>
+🚗 Carro
+</label>
+
+<label>
+<input type="radio" name="transport" value="bus">
+🚌 Ônibus
+</label>
+
+<label>
+<input type="radio" name="transport" value="truck">
+🚛 Caminhão
+</label>
+
+</div>
+
+<button type="submit">
+Calcular Emissão
+</button>
+
+</form>
+
+<section id="results" class="hidden">
+<h2>Resultado</h2>
+<div id="results-content"></div>
+</section>
+
+<section id="comparison" class="hidden">
+<h2>Comparação</h2>
+<div id="comparison-content"></div>
+</section>
+
+<section id="carbon-credits" class="hidden">
+<h2>Créditos de Carbono</h2>
+<div id="carbon-credits-content"></div>
+</section>
+
+</main>
+
+<footer class="footer">
+<footer class="footer">
+© 2026 Karen Cristina Geraldo | EcoTrip - Simulador de Impacto Ambiental para Viagens | Bootcamp IA - Projeto GitHub Copilot
+</footer>
+</footer>
+
+<script src="js/routes-data.js"></script>
+<script src="js/config.js"></script>
+<script src="js/calculator.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
