@@ -210,6 +210,13 @@ index.html
 ✔ Arquitetura modular
 
 ---
+Roadmap
+
+✅ V1.0 - MVP Funcional
+🔄 V1.1 - Dashboard ESG e UX Avançada
+📋 V1.2 - Rotas Inteligentes com Mapas
+
+---
 
 ## Desenvolvedora
 
